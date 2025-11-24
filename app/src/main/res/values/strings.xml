@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Screen Pinning</string>
+    <string name="pinText">Tap the button to start screen pinning.</string>
+    <string name="pinButton">Start Screen Pinning</string>
+</resources>

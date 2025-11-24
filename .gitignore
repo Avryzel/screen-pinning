@@ -1,0 +1,45 @@
+Built application files
+*.apk
+*.aab
+*.aar
+*.ap_
+/captures # Added: Screenshots and other captures
+
+Files for the ART/Dalvik VM
+*.dex
+
+Gradle files and directories
+.gradle
+/build
+!/build/generated
+!/build/intermediates/cxx/Debug/
+!/build/intermediates/cxx/Release/
+
+Local configuration files
+local.properties
+.DS_Store
+
+Android Studio / IntelliJ files
+*.iml # Added: Module files
+.idea/workspace.xml
+.idea/libraries/
+.idea/caches/
+.idea/modules.xml
+.idea/navEditor.xml # Added: Navigation Editor config
+.idea/assetWizardSettings.xml # Added: Asset Wizard config
+
+Keystore files (NEVER commit these)
+*.jks
+*.keystore
+
+External native build files
+/obj
+/gen
+.externalNativeBuild # Added: Native build output directory
+.cxx # Added: C/C++ configuration directory
+
+Crashlytics files
+crashlytics.properties
+
+Kotlin metadata
+*.kpt
